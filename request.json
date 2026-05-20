@@ -1,0 +1,17 @@
+{
+  "event": {
+    "token": "TOKEN",
+    "expectedAction": "USER_ACTION",
+    "siteKey": "6Lc1hMEqAAAAABH4AGTnUuvEq_ekKpMdczYyQSO8",
+  }
+}
+{
+https://recaptchaenterprise.googleapis.com/v1/projects/cloudfare-1737671343305/assessments?key=API_KEY
+     -H "Content-Type: application/json" \
+     -H "Authorization: Bearer API_KEY" \
+     -d @request.json
+}
+{
+"annotation": "ANNOTATION_LABEL"
+"reasons": "ANNOTATION_REASON"
+}
